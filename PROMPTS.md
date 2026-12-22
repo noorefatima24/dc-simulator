@@ -139,3 +139,35 @@ successful.
 
 Result:
 The webpage was created alongwith all the changes and modifications. It runs accurately.
+
+## Prompt 4
+Modify the existing circuit simulator webpage while preserving all currently working features and functionality.
+
+Implement the following improvements:
+
+1. Floating Node Detection: Detect any node that is not properly connected to the circuit and display a clear, understandable error message identifying the floating node.
+
+2. Shorted Source Detection: Detect when a voltage source is short-circuited and display an appropriate error message instead of attempting to solve the circuit.
+
+3. Missing Ground Detection: If the circuit does not contain a ground reference, prevent simulation and display a clear error explaining that a ground connection is required.
+
+4. Ammeter: Add an interactive ammeter that users can place in a branch to measure the current flowing through that branch.
+
+5. Voltmeter: Add an interactive voltmeter that users can connect across two nodes to measure the potential difference between them.
+
+6. Check My Answer Mode: Add a mode called "Check My Answer" where users can manually enter their calculated node voltages and branch currents. Compare their answers with the simulator's calculated results and display whether each answer is correct or incorrect, including the correct value when an answer is incorrect.
+
+Important requirements:
+
+- All tools must work interactively with the existing circuit grid.
+- Preserve component placement, rotation, movement, wiring, and existing simulation functionality.
+- Ensure measurements are calculated correctly using the circuit's actual connections.
+- Display clear and user-friendly error messages.
+- Do not break or remove any existing features.
+- Test all new features using different circuit configurations before considering the implementation complete.
+
+Status:
+successful
+
+Result:
+modifications were made regarding the addition of an error showing up for a floating node, a shorted source or a missing ground, and the addition of ammeter, voltmeter, and a "check my answer" mode.
